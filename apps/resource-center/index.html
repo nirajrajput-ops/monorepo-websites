@@ -755,7 +755,7 @@
 
 <!-- ══════════════════════════════════════════ HEADER ══ -->
 <header class="header">
-  <a href="#" class="header-logo" onclick="navigate('home')">
+  <a href="#" class="header-logo" onclick="navigate('home', 'header_logo')">
     <span class="header-logo-mark">⚡</span>
     TaskFlow
   </a>
@@ -783,55 +783,55 @@
 
     <div class="nav-group">
       <div class="nav-group-label">Start here</div>
-      <a class="nav-item active" onclick="navigate('home')" href="#">
+      <a class="nav-item active" onclick="navigate('home', 'sidebar')" href="#">
         <span class="nav-icon">🏠</span> Home
       </a>
-      <a class="nav-item" onclick="navigate('getting-started')" href="#">
+      <a class="nav-item" onclick="navigate('getting-started', 'sidebar')" href="#">
         <span class="nav-icon">🚀</span> Getting Started
       </a>
     </div>
 
     <div class="nav-group">
       <div class="nav-group-label">AI Assistant</div>
-      <a class="nav-item" onclick="navigate('ai-overview')" href="#">
+      <a class="nav-item" onclick="navigate('ai-overview', 'sidebar')" href="#">
         <span class="nav-icon">🤖</span> How It Works
       </a>
-      <a class="nav-item" onclick="navigate('command-reference')" href="#">
+      <a class="nav-item" onclick="navigate('command-reference', 'sidebar')" href="#">
         <span class="nav-icon">📋</span> Command Reference <span class="nav-badge">15+</span>
       </a>
-      <a class="nav-item" onclick="navigate('date-parsing')" href="#">
+      <a class="nav-item" onclick="navigate('date-parsing', 'sidebar')" href="#">
         <span class="nav-icon">📅</span> Dates &amp; Times
       </a>
-      <a class="nav-item" onclick="navigate('context-memory')" href="#">
+      <a class="nav-item" onclick="navigate('context-memory', 'sidebar')" href="#">
         <span class="nav-icon">🧠</span> Context Memory
       </a>
     </div>
 
     <div class="nav-group">
       <div class="nav-group-label">Features</div>
-      <a class="nav-item" onclick="navigate('tasks')" href="#">
+      <a class="nav-item" onclick="navigate('tasks', 'sidebar')" href="#">
         <span class="nav-icon">✓</span> Tasks
       </a>
-      <a class="nav-item" onclick="navigate('categories')" href="#">
+      <a class="nav-item" onclick="navigate('categories', 'sidebar')" href="#">
         <span class="nav-icon">🏷️</span> Categories
       </a>
-      <a class="nav-item" onclick="navigate('dashboard')" href="#">
+      <a class="nav-item" onclick="navigate('dashboard', 'sidebar')" href="#">
         <span class="nav-icon">📊</span> Dashboard
       </a>
-      <a class="nav-item" onclick="navigate('reminders')" href="#">
+      <a class="nav-item" onclick="navigate('reminders', 'sidebar')" href="#">
         <span class="nav-icon">🔔</span> Reminders
       </a>
     </div>
 
     <div class="nav-group">
       <div class="nav-group-label">Reference</div>
-      <a class="nav-item" onclick="navigate('faq')" href="#">
+      <a class="nav-item" onclick="navigate('faq', 'sidebar')" href="#">
         <span class="nav-icon">❓</span> FAQ
       </a>
-      <a class="nav-item" onclick="navigate('troubleshooting')" href="#">
+      <a class="nav-item" onclick="navigate('troubleshooting', 'sidebar')" href="#">
         <span class="nav-icon">🔧</span> Troubleshooting
       </a>
-      <a class="nav-item" onclick="navigate('changelog')" href="#">
+      <a class="nav-item" onclick="navigate('changelog', 'sidebar')" href="#">
         <span class="nav-icon">📝</span> Changelog <span class="nav-badge">v1.0</span>
       </a>
     </div>
@@ -855,32 +855,32 @@
       </div>
 
       <div class="ql-grid">
-        <a class="ql-card" onclick="navigate('getting-started')" href="#">
+        <a class="ql-card" onclick="navigate('getting-started', 'quick_link')" href="#">
           <div class="ql-icon">🚀</div>
           <div class="ql-title">Getting Started</div>
           <div class="ql-desc">New to TaskFlow? Start here. Up and running in under 2 minutes.</div>
         </a>
-        <a class="ql-card" onclick="navigate('command-reference')" href="#">
+        <a class="ql-card" onclick="navigate('command-reference', 'quick_link')" href="#">
           <div class="ql-icon">📋</div>
           <div class="ql-title">Command Reference</div>
           <div class="ql-desc">Complete list of all 15+ AI commands with patterns and examples.</div>
         </a>
-        <a class="ql-card" onclick="navigate('ai-overview')" href="#">
+        <a class="ql-card" onclick="navigate('ai-overview', 'quick_link')" href="#">
           <div class="ql-icon">🤖</div>
           <div class="ql-title">AI Assistant Guide</div>
           <div class="ql-desc">Learn how the natural language engine understands your commands.</div>
         </a>
-        <a class="ql-card" onclick="navigate('tasks')" href="#">
+        <a class="ql-card" onclick="navigate('tasks', 'quick_link')" href="#">
           <div class="ql-icon">✓</div>
           <div class="ql-title">Tasks Guide</div>
           <div class="ql-desc">Everything about creating, editing, and managing your tasks.</div>
         </a>
-        <a class="ql-card" onclick="navigate('faq')" href="#">
+        <a class="ql-card" onclick="navigate('faq', 'quick_link')" href="#">
           <div class="ql-icon">❓</div>
           <div class="ql-title">FAQ</div>
           <div class="ql-desc">Answers to the most frequently asked questions about TaskFlow.</div>
         </a>
-        <a class="ql-card" onclick="navigate('changelog')" href="#">
+        <a class="ql-card" onclick="navigate('changelog', 'quick_link')" href="#">
           <div class="ql-icon">📝</div>
           <div class="ql-title">Changelog</div>
           <div class="ql-desc">What's new, what's improved, and what's been fixed in each release.</div>
@@ -915,7 +915,7 @@
     <!-- ══════════════════════ PAGE: GETTING STARTED ══ -->
     <div class="page" id="page-getting-started">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Getting Started
       </div>
@@ -1027,7 +1027,7 @@
     <!-- ══════════════════════ PAGE: AI OVERVIEW ══ -->
     <div class="page" id="page-ai-overview">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         AI Assistant
       </div>
@@ -1105,7 +1105,7 @@
     <!-- ══════════════════════ PAGE: COMMAND REFERENCE ══ -->
     <div class="page" id="page-command-reference">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         AI Assistant
         <span class="breadcrumb-sep">›</span>
@@ -1334,7 +1334,7 @@
     <!-- ══════════════════════ PAGE: DATE PARSING ══ -->
     <div class="page" id="page-date-parsing">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         AI Assistant
         <span class="breadcrumb-sep">›</span>
@@ -1411,7 +1411,7 @@ Add high priority task "Launch prep" due May 30 at 2pm</pre>
     <!-- ══════════════════════ PAGE: CONTEXT MEMORY ══ -->
     <div class="page" id="page-context-memory">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         AI Assistant
         <span class="breadcrumb-sep">›</span>
@@ -1482,7 +1482,7 @@ You:  Delete it
     <!-- ══════════════════════ PAGE: TASKS ══ -->
     <div class="page" id="page-tasks">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Tasks
       </div>
@@ -1572,7 +1572,7 @@ Complete subtask "Book venue" of Plan team offsite</pre>
     <!-- ══════════════════════ PAGE: CATEGORIES ══ -->
     <div class="page" id="page-categories">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Categories
       </div>
@@ -1654,7 +1654,7 @@ Show all categories</pre>
     <!-- ══════════════════════ PAGE: DASHBOARD ══ -->
     <div class="page" id="page-dashboard">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Dashboard
       </div>
@@ -1688,7 +1688,7 @@ Show all categories</pre>
     <!-- ══════════════════════ PAGE: REMINDERS ══ -->
     <div class="page" id="page-reminders">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Reminders
       </div>
@@ -1735,7 +1735,7 @@ Add task "Submit expenses" due Friday remind me 1 day before</pre>
     <!-- ══════════════════════ PAGE: FAQ ══ -->
     <div class="page" id="page-faq">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         FAQ
       </div>
@@ -1791,7 +1791,7 @@ Add task "Submit expenses" due Friday remind me 1 day before</pre>
     <!-- ══════════════════════ PAGE: TROUBLESHOOTING ══ -->
     <div class="page" id="page-troubleshooting">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Troubleshooting
       </div>
@@ -1818,7 +1818,7 @@ Add task "Submit expenses" due Friday remind me 1 day before</pre>
       </div>
 
       <h3 class="sh3">Date not parsed correctly</h3>
-      <p class="body-text">Some ambiguous phrases may not resolve as expected. Use ISO format (<code>2026-05-28</code>) for guaranteed accuracy, or check the <a onclick="navigate('date-parsing')" href="#" style="color:var(--accent)">Date Parsing reference</a>.</p>
+      <p class="body-text">Some ambiguous phrases may not resolve as expected. Use ISO format (<code>2026-05-28</code>) for guaranteed accuracy, or check the <a onclick="navigate('date-parsing', 'inline_link')" href="#" style="color:var(--accent)">Date Parsing reference</a>.</p>
 
       <hr class="divider" />
 
@@ -1855,7 +1855,7 @@ todo_app_notifications</pre>
     <!-- ══════════════════════ PAGE: CHANGELOG ══ -->
     <div class="page" id="page-changelog">
       <div class="breadcrumb">
-        <a onclick="navigate('home')" href="#">Home</a>
+        <a onclick="navigate('home', 'breadcrumb')" href="#">Home</a>
         <span class="breadcrumb-sep">›</span>
         Changelog
       </div>
@@ -1928,7 +1928,25 @@ todo_app_notifications</pre>
     'changelog':        { nav: 12, title: 'Changelog' },
   };
 
-  function navigate(pageId) {
+  // ═══════════════════════ PENDO TRACK EVENTS ═══════════════════════
+  // Sends a Pendo Track Event when the Pendo agent is on the page.
+  // Tracking failures never block navigation or search.
+  function trackPendoEvent(name, properties) {
+    try {
+      if (window.pendo && typeof window.pendo.track === 'function') {
+        window.pendo.track(name, properties);
+      }
+    } catch (err) {
+      // Ignore tracking errors so the Resource Center keeps working
+    }
+  }
+
+  // source: where the visitor opened the article from
+  // (sidebar, quick_link, breadcrumb, inline_link, header_logo, search_result, url_hash)
+  function navigate(pageId, source) {
+    // Send any pending search before leaving the results list
+    if (source === 'search_result') flushSearchTracking();
+
     // hide all pages
     pages.forEach(p => p.classList.remove('active'));
     navItems.forEach(n => n.classList.remove('active'));
@@ -1942,6 +1960,18 @@ todo_app_notifications</pre>
     window.scrollTo({ top: 0, behavior: 'smooth' });
     closeSearchResults();
     closeSidebar();
+
+    // docs_article_viewed: the article swap doesn't change the URL, so Pages can't tell articles apart
+    if (target) {
+      const indexEntry = searchIndex.find(item => item.id === pageId);
+      trackPendoEvent('docs_article_viewed', {
+        pageId: pageId,
+        pageTitle: info ? info.title : pageId,
+        section: indexEntry ? indexEntry.section : 'unknown',
+        source: source || 'unknown',
+        searchQuery: source === 'search_result' ? lastSearchQuery : '',
+      });
+    }
   }
 
   // ═══════════════════════ SEARCH ═══════════════════════
@@ -1964,9 +1994,44 @@ todo_app_notifications</pre>
   const searchInput = document.getElementById('search-input');
   const resultsEl = document.getElementById('search-results');
 
+  // docs_search_performed: debounced so it fires once per settled query, not on every keystroke
+  const SEARCH_TRACK_DELAY_MS = 800;
+  let searchTrackTimer = null;
+  let pendingSearch = null;
+  let lastTrackedSearchQuery = '';
+  let lastSearchQuery = '';
+
+  function flushSearchTracking() {
+    clearTimeout(searchTrackTimer);
+    searchTrackTimer = null;
+    if (!pendingSearch) return;
+    const search = pendingSearch;
+    pendingSearch = null;
+    if (search.query === lastTrackedSearchQuery) return;
+    lastTrackedSearchQuery = search.query;
+    trackPendoEvent('docs_search_performed', {
+      query: search.query.slice(0, 100),
+      resultsCount: search.matchedPageIds.length,
+      matchedPageIds: search.matchedPageIds,
+      hasResults: search.matchedPageIds.length > 0,
+    });
+  }
+
+  function scheduleSearchTracking(query, matches) {
+    clearTimeout(searchTrackTimer);
+    pendingSearch = { query: query, matchedPageIds: matches.map(m => m.id) };
+    searchTrackTimer = setTimeout(flushSearchTracking, SEARCH_TRACK_DELAY_MS);
+  }
+
   searchInput.addEventListener('input', () => {
     const q = searchInput.value.trim().toLowerCase();
-    if (!q) { closeSearchResults(); return; }
+    if (!q) {
+      clearTimeout(searchTrackTimer);
+      pendingSearch = null;
+      lastTrackedSearchQuery = '';
+      closeSearchResults();
+      return;
+    }
 
     const matches = searchIndex.filter(item =>
       item.title.toLowerCase().includes(q) ||
@@ -1980,7 +2045,7 @@ todo_app_notifications</pre>
       resultsEl.innerHTML =
         `<div class="sr-header">${matches.length} result${matches.length > 1 ? 's' : ''}</div>` +
         matches.map(m => `
-          <div class="sr-item" onclick="navigate('${m.id}'); searchInput.value=''">
+          <div class="sr-item" onclick="navigate('${m.id}', 'search_result'); searchInput.value=''">
             <span class="sr-icon">${m.icon}</span>
             <div>
               <div class="sr-title">${m.title}</div>
@@ -1990,6 +2055,9 @@ todo_app_notifications</pre>
         `).join('');
     }
     resultsEl.classList.add('visible');
+
+    lastSearchQuery = q;
+    scheduleSearchTracking(q, matches);
   });
 
   searchInput.addEventListener('keydown', e => {
@@ -2046,7 +2114,7 @@ todo_app_notifications</pre>
   // ═══════════════════════ HASH ROUTING ═══════════════════════
   function handleHash() {
     const hash = window.location.hash.replace('#', '');
-    if (hash && pageMap[hash]) navigate(hash);
+    if (hash && pageMap[hash]) navigate(hash, 'url_hash');
   }
   window.addEventListener('hashchange', handleHash);
   handleHash();
